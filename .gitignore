@@ -1,0 +1,42 @@
+# ==========================================================
+#  .gitignore para proyectos STM32CubeIDE / STM32CubeMX
+# ==========================================================
+
+# --- Carpetas de compilación (se regeneran al compilar) ---
+**/Debug/
+**/Release/
+**/build/
+
+# --- Artefactos de compilación ---
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.a
+*.lst
+*.obj
+
+# --- Archivos generados por el IDE / workspace de Eclipse ---
+.metadata/
+RemoteSystemsTempFiles/
+*.launch
+
+# --- Backups y temporales ---
+*.bak
+*~
+*.tmp
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Otros editores ---
+.vscode/
+.idea/
